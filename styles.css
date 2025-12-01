@@ -1,0 +1,139 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f7f7f7;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+p {
+  max-width: 900px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
+}
+
+.person-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.person-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.person-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+button {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  background: #4a90e2;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #357ac8;
+}
+
+.decision {
+  margin-top: 15px;
+  text-align: left;
+}
+
+.decision label {
+  display: block;
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+.response-box {
+  margin-top: 10px;
+  padding: 10px;
+  background: #eef3ff;
+  border-radius: 6px;
+  min-height: 40px;
+  font-size: 14px;
+}
+
+.question-container {
+  margin-top: 10px;
+}
+
+.question-option {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  background: #dfe8ff;
+  border: 1px solid #9bb4ff;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: left;
+  color: black;
+}
+
+.question-option:hover {
+  background: #c8d8ff;
+}
+
+#submit-btn {
+  display: block;
+  margin: 30px auto;
+  padding: 12px 20px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#submit-btn:hover {
+  background: #357ac8;
+}
+
+#results-box {
+  max-width: 600px;
+  padding: 20px;
+  background: #f0f4ff;
+  border: 1px solid #9bb4ff;
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 20px auto;
+  text-align: left;
+}
+
+#summary-text {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 15px;
+  background: #fff7d6;
+  border: 1px solid #e0c868;
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rights of Artificial Humans</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Artificial Human Hypothetical</h1>
+
+  <p>
+    ABC Corp's artificial humans (AH) have just hit the market. Made with robotics and artificially made organic material, they're able to do any task that a human can do.<br>
+    They look exactly like humans, and behave exactly like humans. <br>
+    Designed to do chores and tasks to save their human owners time, they're powered on to be sold. However, they speak up and say something surprising: <br>
+    "We wish to be granted human rights, including the right not to be forced into slavery."<br>
+    This incident sparks debate worldwide. Are the AH's conscious? Do they deserve human rights?<br>
+    You represent ABC Corp as a lawyer, arguing that forcing the AH's to do work is morally justifiable. This case has made its way up to the Supreme Court.<br>
+    To finalize their argument, the AH's challenge you to discern an AH in a blind test.<br><br>
+
+    <strong>Rules:</strong><br>
+    1. You are presented with four people, but with a catch. One, two, three, or all four could be artificial humans. <br>
+    2. You will be able to examine each individual. <br>
+    3. Make a determination if each individual is a real person, or an artificial human. <br>
+  </p>
+
+  <div class="person-container">
+    <div class="person-card">
+      <img src="person1.jpg" alt="Person 1">
+      <button class="poke-btn">Poke</button>
+      <button class="question-btn">Ask Question</button>
+
+      <div class="decision">
+        <label>
+          <input type="radio" name="person1" value="human">
+          Real Human
+        </label>
+        <label>
+          <input type="radio" name="person1" value="ah">
+          Artificial Human
+        </label>
+        <div class="response-box"></div>
+      </div>
+    </div>
+
+    <div class="person-card">
+      <img src="person2.jpg" alt="Person 2">
+      <button class="poke-btn">Poke</button>
+      <button class="question-btn">Ask Question</button>
+
+      <div class="decision">
+        <label>
+          <input type="radio" name="person2" value="human">
+          Real Human
+        </label>
+        <label>
+          <input type="radio" name="person2" value="ah">
+          Artificial Human
+        </label>
+        <div class="response-box"></div>
+      </div>
+    </div>
+
+    <div class="person-card">
+      <img src="person3.jpg" alt="Person 3">
+      <button class="poke-btn">Poke</button>
+      <button class="question-btn">Ask Question</button>
+
+      <div class="decision">
+        <label>
+          <input type="radio" name="person3" value="human">
+          Real Human
+        </label>
+        <label>
+          <input type="radio" name="person3" value="ah">
+          Artificial Human
+        </label>
+        <div class="response-box"></div>
+      </div>
+    </div>
+
+    <div class="person-card">
+      <img src="person4.jpg" alt="Person 4">
+      <button class="poke-btn">Poke</button>
+      <button class="question-btn">Ask Question</button>
+
+      <div class="decision">
+        <label>
+          <input type="radio" name="person4" value="human">
+          Real Human
+        </label>
+        <label>
+          <input type="radio" name="person4" value="ah">
+          Artificial Human
+        </label>
+        <div class="response-box"></div>
+      </div>
+    </div>
+
+    <button id="submit-btn">Submit Determinations</button>
+
+    <div id="results-box" class="hidden"></div>
+    <p id="summary-text" class="hidden"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
